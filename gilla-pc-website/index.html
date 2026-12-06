@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10150e">
+  <meta name="description" content="GILLA PC — a fan-made page for a spooky facility chase game.">
+  <title>GILLA PC — Facility Run</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="gilla-theme">
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="GILLA PC home"><span class="brand-icon">✦</span> GILLA PC</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">THE GAME</a>
+      <a href="#features">SURVIVE</a>
+      <a class="nav-cta" href="#install">GET THE GAME <span>↓</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> THE FACILITY IS NOT EMPTY</p>
+        <h1>GILLA<br><span>PC</span></h1>
+        <p class="intro">Small monkeys. Long hallways. Something big is closing in. Keep moving and find a way out.</p>
+        <div class="hero-actions" id="install">
+          <a class="button primary install-button" href="downloads/index.html" download="index.html"><span>⬇</span> INSTALL</a>
+          <a class="button secondary" href="#about">EXPLORE THE FACILITY <span>↓</span></a>
+        </div>
+        <p class="tiny-note">FAN-MADE DOWNLOAD · HTML GAME FILE</p>
+      </div>
+      <div class="game-art facility-scene" role="img" aria-label="A spooky facility hallway where a large monkey monster chases three small monkeys">
+        <svg class="facility-art" viewBox="0 0 760 500" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="hall" x2="0" y2="1"><stop stop-color="#bac295"/><stop offset="1" stop-color="#646c4d"/></linearGradient>
+            <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#697453"/><stop offset="1" stop-color="#20271d"/></linearGradient>
+            <linearGradient id="redlight" x2="0" y2="1"><stop stop-color="#d84a3f" stop-opacity=".32"/><stop offset="1" stop-color="#d84a3f" stop-opacity="0"/></linearGradient>
+          </defs>
+          <rect width="760" height="500" fill="#161b13"/>
+          <path d="M0 0h760L490 250H270z" fill="#b7bd91"/>
+          <path d="M0 0v500l270-250V0z" fill="#858d67"/>
+          <path d="M760 0v500L490 250V0z" fill="#737c59"/>
+          <path d="M0 500h760L490 250H270z" fill="url(#floor)"/>
+          <path d="M270 0h220v250H270z" fill="url(#hall)"/>
+          <path d="M310 42h140v12H310zM326 101h108v9H326z" fill="#e9f2ba" opacity=".8"/>
+          <path d="M0 345l270-95M0 400l270-120M760 345l-270-95M760 400L490 280" stroke="#b4bd88" stroke-width="4" opacity=".45"/>
+          <path d="M150 0v365M610 0v365M255 0v265M505 0v265" stroke="#38412e" stroke-width="8" opacity=".7"/>
+          <path d="M0 0h760v500H0z" fill="url(#redlight)"/>
+          <g id="monkey-one" class="small-monkey" transform="translate(420 300) scale(.8)">
+            <ellipse cx="0" cy="42" rx="25" ry="34" fill="#92c44d"/><circle cx="0" cy="-2" r="24" fill="#9ed456"/><circle cx="-23" cy="-4" r="11" fill="#7ba63f"/><circle cx="23" cy="-4" r="11" fill="#7ba63f"/>
+            <path d="M-16-7l12-3M4-10l12 3" fill="none" stroke="#e9d8b8" stroke-width="3"/><circle cx="-8" cy="-5" r="2.7" fill="#ff526a"/><circle cx="9" cy="-5" r="2.7" fill="#ff526a"/><path d="M-12 7q12 5 24 0l-3 8h-18z" fill="#765846"/>
+            <path d="M-20 27l-28 25 8 8 30-17M20 27l28 20-7 9-30-13M-10 66l-16 31 12 4 21-27M10 66l18 30 12-5-17-35" fill="none" stroke="#92c44d" stroke-width="13" stroke-linecap="round"/>
+          </g>
+          <g id="monkey-two" class="small-monkey" transform="translate(465 330) scale(.64)">
+            <ellipse cx="0" cy="42" rx="25" ry="34" fill="#59b5a2"/><circle cx="0" cy="-2" r="24" fill="#65c8b0"/><circle cx="-23" cy="-4" r="11" fill="#4a9888"/><circle cx="23" cy="-4" r="11" fill="#4a9888"/>
+            <path d="M-16-7l12-3M4-10l12 3" fill="none" stroke="#e9d8b8" stroke-width="3"/><circle cx="-8" cy="-5" r="2.7" fill="#ff526a"/><circle cx="9" cy="-5" r="2.7" fill="#ff526a"/><path d="M-12 7q12 5 24 0l-3 8h-18z" fill="#8a6855"/>
+            <path d="M-20 27l-28 25 8 8 30-17M20 27l28 20-7 9-30-13M-10 66l-16 31 12 4 21-27M10 66l18 30 12-5-17-35" fill="none" stroke="#65c8b0" stroke-width="13" stroke-linecap="round"/>
+          </g>
+          <g id="monkey-three" class="small-monkey" transform="translate(365 365) scale(.55)">
+            <ellipse cx="0" cy="42" rx="25" ry="34" fill="#dca34e"/><circle cx="0" cy="-2" r="24" fill="#eaba61"/><circle cx="-23" cy="-4" r="11" fill="#bd873e"/><circle cx="23" cy="-4" r="11" fill="#bd873e"/>
+            <path d="M-16-7l12-3M4-10l12 3" fill="none" stroke="#e9d8b8" stroke-width="3"/><circle cx="-8" cy="-5" r="2.7" fill="#ff526a"/><circle cx="9" cy="-5" r="2.7" fill="#ff526a"/><path d="M-12 7q12 5 24 0l-3 8h-18z" fill="#8a6855"/>
+            <path d="M-20 27l-28 25 8 8 30-17M20 27l28 20-7 9-30-13M-10 66l-16 31 12 4 21-27M10 66l18 30 12-5-17-35" fill="none" stroke="#eaba61" stroke-width="13" stroke-linecap="round"/>
+          </g>
+          <g id="big-gorilla" class="monster" transform="translate(165 292) scale(1.38)">
+            <ellipse cx="0" cy="47" rx="40" ry="57" fill="#211a20"/><circle cx="0" cy="-18" r="40" fill="#48343a"/><circle cx="-39" cy="-18" r="19" fill="#30232a"/><circle cx="39" cy="-18" r="19" fill="#30232a"/>
+            <path d="M-29-24q12-15 24 0M5-24q12-15 24 0" fill="none" stroke="#ff354f" stroke-width="8" stroke-linecap="round"/><path d="M-24-49l9 8 5-12m18 4 10 8 7-11" fill="none" stroke="#20171b" stroke-width="5" stroke-linecap="round"/><ellipse cx="0" cy="-1" rx="23" ry="16" fill="#6c5753"/><ellipse cx="0" cy="5" rx="5" ry="4" fill="#17110e"/><g class="monster-jaw"><path d="M-19 4q19 10 38 0v17q-19 10-38 0z" fill="#180b10" stroke="#24151b" stroke-width="2"/><path d="M-16 7l5 12 4-10M-4 9l4 7 4-7M8 9l4 10 5-12" fill="#e7dfc9" stroke="#968a78" stroke-width="1"/><path d="M-10 19l5-8 4 9M6 20l5-9 5 7" fill="#d5c9b0" stroke="#685b55" stroke-width="1"/></g><g id="sauce-stain" class="sauce-stain"><path d="M-24 8q-8 9-4 17 6-7 11 4 5-9 12 3 5-10 13-6 2-10-6-15-9 7-15-2-5 5-11-1z" fill="#8f1830"/><path d="M-19 18l-6 15m30-13 8 13" stroke="#a82b3c" stroke-width="4" stroke-linecap="round"/><circle cx="-28" cy="28" r="3" fill="#a82b3c"/><circle cx="24" cy="29" r="2.5" fill="#a82b3c"/></g>
+            <path d="M-32 31l-56 37 8 15 62-27M32 31l56 33-9 16-61-23M-20 91l-29 54 18 9 37-49M20 91l30 53 18-10-37-51" fill="none" stroke="#30242b" stroke-width="24" stroke-linecap="round"/>
+          </g>
+          <g class="impact-mark"><path d="M448 272l8-18 7 15 17-11-7 19 18 2-17 10 10 15-19-7-6 18-7-18-17 10 6-20-18-3 18-9-9-16z" fill="#8f1830"/><path d="M432 267l-16-9m73 7 14-10m-47 77-4 15m30-30 14 7" fill="none" stroke="#ad2540" stroke-width="6" stroke-linecap="round"/><circle cx="430" cy="302" r="4" fill="#c53a50"/><circle cx="489" cy="326" r="3" fill="#c53a50"/></g>
+          <path d="M0 0h760v500H0z" fill="none" stroke="#11170f" stroke-width="18"/>
+          <text x="26" y="465" fill="#c6d17b" font-family="monospace" font-size="16" letter-spacing="3">SECTOR 03 // RUN</text>
+          <circle cx="716" cy="35" r="7" fill="#ed5147"/><circle cx="716" cy="35" r="16" fill="#ed5147" opacity=".18"/>
+        </svg>
+        <div class="art-label"><span class="status-dot"></span> <span id="hunt-status">MONSTER APPROACHING</span></div><div class="grab-hint">GRAB A MONKEY — DROP AT MOUTH — CLICK GORILLA TO SPIT IT OUT</div><div id="feed-line" class="feed-line" aria-live="polite"></div>
+      </div>
+      <div class="scroll-hint">DON'T STOP MOVING <span>⌄</span></div>
+    </section>
+    <section class="about section" id="about">
+      <div class="section-tag">01 / THE ESCAPE</div>
+      <div><h2>RUN FAST.<br><span>HELP YOUR CREW.</span></h2><p>Race through the facility as little monkeys while a monster follows close behind. Stick together, watch the corners, and find your route through the halls.</p><a class="text-link" href="#features">CHECK YOUR SURVIVAL NOTES <span>→</span></a></div>
+      <div class="planet-card"><p>FACILITY LOG / 003</p><small>Movement detected in the next corridor. Keep going.</small></div>
+    </section>
+    <section class="features section" id="features">
+      <div class="section-tag">02 / SURVIVAL NOTES</div>
+      <h2>THE EXIT IS<br><span>SOMEWHERE AHEAD.</span></h2>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">↟</div><h3>KEEP MOVING</h3><p>Use the halls, corners, and walls to stay one step ahead of the monster.</p><span class="card-index">01</span></article>
+        <article class="feature-card"><div class="feature-icon">◉</div><h3>STAY TOGETHER</h3><p>Look out for your crew and call out danger when the hallway goes quiet.</p><span class="card-index">02</span></article>
+        <article class="feature-card"><div class="feature-icon">!</div><h3>FIND THE EXIT</h3><p>Keep exploring the facility until you find a way out. Don't let the chase split you up.</p><span class="card-index">03</span></article>
+      </div>
+    </section>
+    <section class="end-card"><div class="end-stars">✦ &nbsp; · &nbsp; ✧ &nbsp; · &nbsp; ✦</div><p>READY TO ENTER?</p><h2>GILLA PC</h2><a class="button primary" href="downloads/index.html" download="index.html">⬇ &nbsp; INSTALL</a></section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-icon">✦</span> GILLA PC</a><p>FAN-MADE PAGE · GAME FILE DOWNLOAD</p><a class="footer-link" href="https://github.com/YOUR-USERNAME/YOUR-REPO">VIEW SOURCE ↗</a></footer>
+  <script>
+    (() => {
+      const svg = document.querySelector('.facility-art');
+      const runners = ['monkey-one', 'monkey-two', 'monkey-three'].map(id => document.getElementById(id));
+      const status = document.getElementById('hunt-status');
+      const gorilla = document.getElementById('big-gorilla');
+      const feedLine = document.getElementById('feed-line');
+      let active = null, feedCount = 0;
+      runners.forEach(monkey => svg.insertBefore(monkey, gorilla.nextSibling));
+      const toSvg = event => {
+        const point = svg.createSVGPoint(); point.x = event.clientX; point.y = event.clientY;
+        return point.matrixTransform(svg.getScreenCTM().inverse());
+      };
+      function shockBolt(monkey) {
+        const bolt = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        bolt.setAttribute('class', 'shock-zap');
+        bolt.setAttribute('d', 'M-44-30l10-18-2 17 16-23-8 22 13-6-21 31 5-18z');
+        monkey.appendChild(bolt);
+        return bolt;
+      }
+      function feed(monkey) {
+        monkey.classList.add('eaten');
+        gorilla.classList.remove('eating'); void gorilla.getBoundingClientRect();
+        gorilla.classList.add('fed', 'eating');
+        window.setTimeout(() => gorilla.classList.remove('eating'), 1500);
+        feedCount++;
+        const words = feedCount % 2 ? 'Yummy!' : 'Tastes like thebest28.';
+        feedLine.textContent = words;
+        feedLine.classList.remove('show'); void feedLine.offsetWidth; feedLine.classList.add('show');
+        status.textContent = 'MONSTER FED';
+        if (window.playMonsterChomp) window.playMonsterChomp();
+        if (window.startCursorDrip) window.startCursorDrip();
+        for (let i = 0; i < 2; i++) {
+          const drop = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+          drop.setAttribute('class', 'sauce-drop');
+          drop.setAttribute('cx', String((Math.random() * 40 - 20).toFixed(1)));
+          drop.setAttribute('cy', String((Math.random() * 18 + 14).toFixed(1)));
+          drop.setAttribute('r', String((Math.random() * 3 + 2).toFixed(1)));
+          drop.setAttribute('fill', '#a82b3c'); gorilla.appendChild(drop);
+        }
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+          const voiceLine = new SpeechSynthesisUtterance(words);
+          voiceLine.rate = 0.86; voiceLine.pitch = 0.72;
+          window.speechSynthesis.speak(voiceLine);
+        }
+        window.setTimeout(() => feedLine.classList.remove('show'), 2600);
+      }
+      svg.addEventListener('pointerdown', event => {
+        const monkey = event.target.closest && event.target.closest('.small-monkey');
+        if (!monkey || monkey.classList.contains('escaped') || monkey.classList.contains('eaten')) return;
+        event.preventDefault();
+        const point = toSvg(event);
+        const match = monkey.getAttribute('transform').match(/translate\(([-\d.]+)[,\s]+([-\d.]+)\)\s*scale\(([-\d.]+)\)/);
+        if (!match) return;
+        const x = Number(match[1]), y = Number(match[2]);
+        active = { monkey, pointerId: event.pointerId, offsetX: point.x - x, offsetY: point.y - y, scale: match[3], x, y, bolt: shockBolt(monkey) };
+        monkey.classList.remove('tagged'); monkey.classList.add('grabbed', 'shocked');
+        status.textContent = 'GRABBED — SHOCKED!';
+        svg.setPointerCapture(event.pointerId);
+      });
+      svg.addEventListener('pointermove', event => {
+        if (!active || active.pointerId !== event.pointerId) return;
+        const point = toSvg(event);
+        active.x = point.x - active.offsetX; active.y = point.y - active.offsetY;
+        active.monkey.setAttribute('transform', `translate(${active.x.toFixed(1)} ${active.y.toFixed(1)}) scale(${active.scale})`);
+      });
+      function release(event) {
+        if (!active || active.pointerId !== event.pointerId) return;
+        const point = toSvg(event), monkey = active.monkey;
+        monkey.classList.remove('grabbed', 'shocked'); active.bolt.remove();
+        if (Math.hypot(point.x - 165, point.y - 299) < 70) {
+          feed(monkey);
+        } else if (active.x < -90 || active.x > 850 || active.y < -100 || active.y > 590) {
+          monkey.classList.add('escaped'); status.textContent = 'A MONKEY ESCAPED';
+        } else {
+          status.textContent = 'MONSTER APPROACHING';
+        }
+        active = null;
+      }
+      svg.addEventListener('pointerup', release);
+      svg.addEventListener('pointercancel', release);
+      function spitMonkey() {
+        const monkey = runners.find(item => item.classList.contains('eaten'));
+        if (!monkey) { status.textContent = 'NOTHING TO SPIT OUT'; return; }
+        const match = monkey.getAttribute('transform').match(/scale\(([-\d.]+)\)/);
+        const scale = match ? match[1] : '.7';
+        const startX = 166, startY = 291, endX = 390 + Math.random() * 85, endY = 350 + Math.random() * 55;
+        monkey.classList.remove('eaten', 'tagged', 'escaped');
+        monkey.classList.add('spitting');
+        monkey.setAttribute('transform', `translate(${startX} ${startY}) scale(${scale})`);
+        svg.insertBefore(monkey, svg.querySelector('.impact-mark'));
+        if (window.playSpitSound) window.playSpitSound();
+        status.textContent = 'THE MONSTER SPITS ONE OUT';
+        const began = performance.now();
+        function fly(now) {
+          const t = Math.min(1, (now - began) / 720), ease = 1 - Math.pow(1 - t, 2);
+          const x = startX + (endX - startX) * ease;
+          const y = startY + (endY - startY) * ease - Math.sin(Math.PI * t) * 90;
+          monkey.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${scale})`);
+          if (t < 1) requestAnimationFrame(fly);
+          else {
+            monkey.classList.remove('spitting'); monkey.classList.add('landed');
+            const ring = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+            ring.setAttribute('class', 'landing-ring'); ring.setAttribute('cx', endX.toFixed(1)); ring.setAttribute('cy', (endY + 45).toFixed(1)); ring.setAttribute('r', '8');
+            svg.insertBefore(ring, monkey);
+            window.setTimeout(() => { monkey.classList.remove('landed'); ring.remove(); }, 600);
+            if (window.playLandingSound) window.playLandingSound();
+            status.textContent = 'MONKEY LANDED';
+          }
+        }
+        requestAnimationFrame(fly);
+      }
+      gorilla.addEventListener('click', spitMonkey);
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        function cycle() {
+          const available = runners.filter(monkey => !monkey.classList.contains('escaped') && !monkey.classList.contains('eaten'));
+          available.forEach(monkey => monkey.classList.remove('tagged'));
+          if (!available.length) { status.textContent = 'MONSTER FED — ALL GONE'; window.setTimeout(cycle, 5000); return; }
+          let count = 0;
+          status.textContent = 'MONSTER APPROACHING';
+          function tagNext() {
+            if (count < available.length) {
+              const monkey = available[count++];
+              if (!monkey.classList.contains('grabbed')) monkey.classList.add('tagged');
+              status.textContent = monkey.classList.contains('grabbed') ? 'MONKEY FIGHTS BACK' : 'RUNNER TAGGED';
+              window.setTimeout(tagNext, 2600);
+            } else {
+              const left = runners.filter(monkey => !monkey.classList.contains('tagged') && !monkey.classList.contains('escaped') && !monkey.classList.contains('eaten')).length;
+              status.textContent = left ? 'CHASE STILL ON' : 'MONSTER WINS — ALL TAGGED';
+              window.setTimeout(cycle, 4200);
+            }
+          }
+          window.setTimeout(tagNext, 1500);
+        }
+        window.setTimeout(cycle, 12000);
+      }
+    })();
+  </script>
+  <script>
+    (() => {
+      let audioContext;
+      function context() {
+        const Audio = window.AudioContext || window.webkitAudioContext;
+        if (!Audio) return null;
+        if (!audioContext) audioContext = new Audio();
+        return audioContext;
+      }
+      function tone(ctx, frequency, endFrequency, startAt, duration, volume, waveform) {
+        const osc = ctx.createOscillator(), gain = ctx.createGain();
+        osc.type = waveform;
+        osc.frequency.setValueAtTime(frequency, startAt);
+        osc.frequency.exponentialRampToValueAtTime(endFrequency, startAt + duration);
+        gain.gain.setValueAtTime(0.0001, startAt);
+        gain.gain.exponentialRampToValueAtTime(volume, startAt + 0.012);
+        gain.gain.exponentialRampToValueAtTime(0.0001, startAt + duration);
+        osc.connect(gain); gain.connect(ctx.destination);
+        osc.start(startAt); osc.stop(startAt + duration + 0.015);
+      }
+      window.playMonsterChomp = function() {
+        const ctx = context();
+        if (!ctx) return;
+        const play = () => {
+          const now = ctx.currentTime;
+          const growl = ctx.createOscillator(), lowpass = ctx.createBiquadFilter(), growlGain = ctx.createGain();
+          growl.type = 'sawtooth'; lowpass.type = 'lowpass'; lowpass.frequency.setValueAtTime(230, now);
+          growl.frequency.setValueAtTime(92, now); growl.frequency.exponentialRampToValueAtTime(46, now + 0.48);
+          growlGain.gain.setValueAtTime(0.0001, now); growlGain.gain.exponentialRampToValueAtTime(0.075, now + 0.04); growlGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.5);
+          growl.connect(lowpass); lowpass.connect(growlGain); growlGain.connect(ctx.destination); growl.start(now); growl.stop(now + 0.52);
+          const length = Math.floor(ctx.sampleRate * 0.2), buffer = ctx.createBuffer(1, length, ctx.sampleRate), data = buffer.getChannelData(0);
+          for (let i = 0; i < length; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / length);
+          const crunch = ctx.createBufferSource(), band = ctx.createBiquadFilter(), crunchGain = ctx.createGain();
+          crunch.buffer = buffer; band.type = 'bandpass'; band.frequency.setValueAtTime(520, now); band.Q.value = 0.8;
+          crunchGain.gain.setValueAtTime(0.0001, now); crunchGain.gain.exponentialRampToValueAtTime(0.035, now + 0.018); crunchGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.2);
+          crunch.connect(band); band.connect(crunchGain); crunchGain.connect(ctx.destination); crunch.start(now); crunch.stop(now + 0.21);
+        };
+        if (ctx.state === 'suspended') ctx.resume().then(play).catch(() => {}); else play();
+      window.playSpitSound = function() {
+        const ctx = context(); if (!ctx) return;
+        const play = () => {
+          const now = ctx.currentTime, length = Math.floor(ctx.sampleRate * 0.28);
+          const buffer = ctx.createBuffer(1, length, ctx.sampleRate), data = buffer.getChannelData(0);
+          for (let i = 0; i < length; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / length);
+          const hiss = ctx.createBufferSource(), filter = ctx.createBiquadFilter(), gain = ctx.createGain();
+          hiss.buffer = buffer; filter.type = 'bandpass'; filter.frequency.setValueAtTime(1100, now); filter.frequency.exponentialRampToValueAtTime(300, now + 0.25);
+          gain.gain.setValueAtTime(0.0001, now); gain.gain.exponentialRampToValueAtTime(0.045, now + 0.025); gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.28);
+          hiss.connect(filter); filter.connect(gain); gain.connect(ctx.destination); hiss.start(now); hiss.stop(now + 0.29);
+          tone(ctx, 360, 135, now, 0.24, 0.035, 'sine');
+        };
+        if (ctx.state === 'suspended') ctx.resume().then(play).catch(() => {}); else play();
+      };
+      window.playLandingSound = function() {
+        const ctx = context(); if (!ctx) return;
+        const play = () => {
+          const now = ctx.currentTime, thud = ctx.createOscillator(), gain = ctx.createGain(), filter = ctx.createBiquadFilter();
+          thud.type = 'sine'; thud.frequency.setValueAtTime(105, now); thud.frequency.exponentialRampToValueAtTime(48, now + 0.16);
+          filter.type = 'lowpass'; filter.frequency.setValueAtTime(180, now);
+          gain.gain.setValueAtTime(0.0001, now); gain.gain.exponentialRampToValueAtTime(0.085, now + 0.012); gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.19);
+          thud.connect(filter); filter.connect(gain); gain.connect(ctx.destination); thud.start(now); thud.stop(now + 0.2);
+        };
+        if (ctx.state === 'suspended') ctx.resume().then(play).catch(() => {}); else play();
+      };      function play(kind) {
+        const ctx = context();
+        if (!ctx) return;
+        const start = () => {
+          const now = ctx.currentTime;
+          if (kind === 'hover') {
+            tone(ctx, 760, 1280, now, 0.085, 0.035, 'sine');
+            tone(ctx, 1180, 1640, now + 0.025, 0.065, 0.018, 'triangle');
+          } else {
+            tone(ctx, 560, 310, now, 0.12, 0.055, 'triangle');
+            tone(ctx, 980, 710, now + 0.018, 0.085, 0.025, 'sine');
+          }
+        };
+        if (ctx.state === 'suspended') ctx.resume().then(start).catch(() => {});
+        else start();
+      }
+      const buttonFor = node => node instanceof Element ? node.closest('a.button, button') : null;
+      document.addEventListener('pointerover', event => {
+        if (event.pointerType && event.pointerType !== 'mouse') return;
+        const button = buttonFor(event.target);
+        if (!button || buttonFor(event.relatedTarget) === button) return;
+        play('hover');
+      });
+      document.addEventListener('click', event => {
+        if (buttonFor(event.target)) play('click');
+      });
+    })();
+  </script>
+  <script>
+    (() => {
+      let dripUntil = 0, lastTrail = 0, lastDrop = 0;
+      window.startCursorDrip = () => { dripUntil = performance.now() + 7500; };
+      function particle(className, x, y, lifetime) {
+        const node = document.createElement('span');
+        node.className = className; node.style.left = `${x}px`; node.style.top = `${y}px`;
+        document.body.appendChild(node);
+        window.setTimeout(() => node.remove(), lifetime);
+      }
+      document.addEventListener('pointermove', event => {
+        if (event.pointerType === 'touch') return;
+        const now = performance.now();
+        if (now - lastTrail > 22) { particle('cursor-blur', event.clientX, event.clientY, 460); lastTrail = now; }
+        if (now < dripUntil && now - lastDrop > 95) {
+          particle('cursor-drip', event.clientX + (Math.random() * 8 - 4), event.clientY + 9, 760);
+          lastDrop = now;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
